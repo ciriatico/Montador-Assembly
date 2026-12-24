@@ -4,6 +4,16 @@ Projeto 1 de Software Básico, disciplina ofertada na Universidade de Brasília 
 ## Descrição ##
 O trabalho implementa um montador em C++ da linguagem Assembly hipotética vista em aula. O processo de tradução é feito em 4 etapas: duas passagens de pré-processamento (uma para comandos IF e EQU e outra para MACROs); e duas passagens de montagem (seguindo o algoritmo de duas passagens).
 
+## Início rápido ##
+
+Requer `g++` e `make`. Compila e roda as três etapas de uma vez, mostrando o código-objeto:
+
+```bash
+make montar ARQ=tests/bin.asm
+```
+
+Abaixo, o passo a passo manual, feito de dentro da pasta `src`.
+
 ## Especificações ##
 O sistema operacional utilizado no desenvolvimento do projeto foi Ubuntu 22.04.1 LTS. Para compilar o arquivo, é necessário executar o comando:
 
@@ -32,3 +42,10 @@ Aceita arquivos com extensão .MCR, que já tenham passado pelos pré-processame
 <code>./montador -o ../tests/bin.MCR</code>
 
 Necessita da flag -o antes do caminho do arquivo, resultando em arquivo-objeto composto de uma única linha, com extensão .OBJ.
+
+---
+
+> **Sobre esta versão:** o projeto original foi feito sem IA. Em 24/12/2026, o repositório foi revitalizado com auxílio de IA (Claude). [Ver a versão original](https://github.com/ciriatico/Montador-Assembly/tree/v1.0.0).
+>
+> O que a IA fez:
+> - Adicionou `Makefile` e início rápido, e conferiu a saída com os arquivos de `tests`. O código não mudou.
